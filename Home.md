@@ -17,6 +17,7 @@ Welcome to the Pintos-User-Program wiki!
 예시 git commit -m "[ADD] example.c example.c 추가"
 
 # Wiki Post Convention
+| 대분류는 각각의 페이지를 사용하며, 하위 글을 작성할 경우 아래 태그에 각각의 타이틀을 작성합니다.
 
 * [MEETING NOTE: 2025.05.13.] : 회의록
 * [ISSUE TRACKING] : 특정 이슈의 추정 과정을 기록 (`project`의 `issue` 해결 과정을 포스트 형식으로 정리)
