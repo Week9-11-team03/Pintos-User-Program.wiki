@@ -17,9 +17,9 @@ Welcome to the Pintos-User-Program wiki!
 예시 git commit -m "[ADD] example.c example.c 추가"
 
 # Wiki Post Convention
-| 대분류는 각각의 페이지를 사용하며, 하위 글을 작성할 경우 아래 태그에 각각의 타이틀을 덧붙여 글을 작성합니다.
+위키 페이지 분류 및 작성 용도입니다. 괄호 안은 각 글의 제목 형식이며, 마크다운 형식을 이용해 글의 depth를 다양화하도록 합니다.
 
-* [MEETING NOTE: 2025.05.13.] : 회의록
-* [ISSUE TRACKING] : 특정 이슈의 추정 과정을 기록 (`project`의 `issue` 해결 과정을 포스트 형식으로 정리)
-* [DEVLOG] : 기능 구현 과정을 정리
-* [NOTE] : 잡다한 기록
+* [MEETING NOTE] : 회의록을 정리합니다. (# 2025.05.03.)
+* [ISSUE TRACKING] : 특정 이슈의 추정 과정을 기록 `project`의 `issue` 해결 과정을 포스트 형식으로 정리. (# 커널 main 함수 작동 오류)
+* [DEVLOG] : 기능 구현 과정을 정리 (printf 시스템 콜 구현)
+* [NOTE] : 잡다한 기록 (# 마일스톤 재설정 필요할듯 합니다 등)
