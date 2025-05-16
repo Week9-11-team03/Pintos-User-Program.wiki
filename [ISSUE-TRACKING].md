@@ -1,5 +1,5 @@
 이슈 해결 과정을 기록합니다.
-## Issue2: 커널 초기화 문제 (가설 추적 방식) - 실패
+# Issue2: 커널 초기화 문제 (가설 추적 방식) - 실패
 
 ### Phase 0. 증상
 
@@ -109,7 +109,7 @@ Translation of call stack:
 
 불변식은 바뀌긴 했지만 threading_started가 true로 바뀌기 전에 세마포를 쓰는 함수가 많고, 그것들이 전부 문제를 일으키고 있다. 
 
-## Issue2에 대한 브리핑
+# Issue2에 대한 브리핑
 
 > 
 > 
@@ -261,7 +261,7 @@ Translation of call stack:
 > Perplexity로부터의 답변: [[pplx.ai/share](https://www.perplexity.ai/search/pplx.ai/share)](https://www.perplexity.ai/search/pplx.ai/share)
 > 
 
-## Issue3: Issue2에 대한 후속 조치
+# Issue3: Issue2에 대한 후속 조치
 
 ### Phase 1. 수정 내용
 
