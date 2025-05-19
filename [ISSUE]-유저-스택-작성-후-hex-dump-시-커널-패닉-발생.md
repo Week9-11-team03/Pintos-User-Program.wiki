@@ -90,8 +90,7 @@ Execution of 'args-many a b c d e f g h i j k l m n o p q r s t u v' complete.
 ### Comment
 
 사실 아직 완전히 이해되진 않는다. 아래는 가설 정립에 도움을 준 퍼플렉시티의 답변
-
-- 답변
+```
     
     ## 페이지 폴트 오류 분석
     
@@ -145,3 +144,4 @@ Execution of 'args-many a b c d e f g h i j k l m n o p q r s t u v' complete.
     ---
     
     Perplexity로부터의 답변: [[pplx.ai/share](https://www.perplexity.ai/search/pplx.ai/share)](https://www.perplexity.ai/search/pplx.ai/share)
+```
