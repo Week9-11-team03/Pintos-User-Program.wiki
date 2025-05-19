@@ -45,10 +45,6 @@ hex_dump(_if.rsp, _if.rsp, KERN_BASE - _if.rsp, true);
 
 이는 매우 큰 메모리 영역을 덤프하려는 시도로, 대부분의 경우 불필요하고 위험합니다.
 
-47480000
-
-80040000
-
 ### Phase 2. 불변식
 
 hex_dump 범위를 KERN_BASE - _if.rsp에서 USER_STACK - _if.rsp로 바꿔주면 hex_dump가 가상 범위를 침범하지 않을 것이다.
