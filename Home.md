@@ -5,7 +5,7 @@ Welcome to the Pintos-User-Program wiki!
 
 # Commit Convention
 
-* [ADD] : 새로운 기능 추가
+* [FEAT] : 새로운 기능 추가
 * [FIX] : 버그 수정
 * [DOCS] : 문서 수정
 * [STYLE] : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
